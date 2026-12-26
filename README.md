@@ -1,16 +1,55 @@
-# React + Vite
+Fio & Arte
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A Fio & Arte é uma loja virtual de produtos artesanais de crochê, desenvolvida como projeto para colocar em prática meus conhecimentos em desenvolvimento web.
 
-Currently, two official plugins are available:
+Acesse o site: https://fio-e-arte.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Sobre o projeto
 
-## React Compiler
+O projeto apresenta uma loja de crochê com uma interface simples e intuitiva, permitindo que os visitantes conheçam os produtos, naveguem pelas categorias e adicionem itens ao carrinho.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Funcionalidades
 
-## Expanding the Oxlint configuration
+Exibição de produtos;
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Filtros por categoria;
+
+Carrinho de compras;
+
+Adição e remoção de produtos;
+
+Cálculo do valor total;
+
+Finalização de pedidos pelo WhatsApp;
+
+Apresentação das formas de pagamento;
+
+Layout adaptável para computadores e celulares.
+
+Tecnologias utilizadas
+
+HTML5
+
+CSS3
+
+JavaScript
+
+React
+
+Vite
+
+Hospedagem
+
+O site está publicado na Netlify.
+
+Link: https://fio-e-arte.netlify.app/
+
+Desenvolvedora
+
+Ana Paula Ferreira Brito
+
+Estudante de Análise e Desenvolvimento de Sistemas (ADS), desenvolvendo projetos para aprimorar meus conhecimentos em programação e desenvolvimento Front-end.
+
+GitHub: https://github.com/anapferreirabrito
+
+Repositório do projeto: https://github.com/anapferreirabrito/fio-e-arte
